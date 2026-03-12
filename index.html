@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Education Videos</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+}
+
+button{
+font-size:20px;
+padding:15px;
+margin:15px;
+width:250px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Health Education Videos</h2>
+
+<button onclick="play1()">sharchop.mov</button>
+<button onclick="play2()">nepali.mov</button>
+<button onclick="play3()">Newborn Care</button>
+
+<br><br>
+
+<video id="video" width="320" controls></video>
+
+<script>
+
+function play1(){
+document.getElementById("video").src="sharchop.mov"
+}
+
+function play2(){
+document.getElementById("video").src="nepali.mov"
+}
+
+function play3(){
+document.getElementById("video").src="newborncare.mp4"
+}
+
+</script>
+
+</body>
+</html>
